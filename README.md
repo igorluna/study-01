@@ -1,3 +1,25 @@
+```mermaid
+flowchart LR
+
+    S1["Semana 1<br/>Clean Code<br/>Code Review"]
+    S2["Semana 2<br/>Arquitetura"]
+    S3["Semana 3<br/>Design Patterns"]
+    S4["Semana 4<br/>Testes"]
+    S5["Semana 5<br/>EF Core + SQL"]
+    S6["Semana 6<br/>APIs + Segurança<br/>Observabilidade"]
+    S7["Semana 7<br/>CI/CD + Qualidade"]
+    S8["Semana 8<br/>Liderança Técnica"]
+
+    S1 --> S2 --> S3 --> S4 --> S5 --> S6 --> S7 --> S8
+
+    classDef done fill:#90EE90,stroke:#333,stroke-width:2px;
+    classDef current fill:#FFD966,stroke:#333,stroke-width:3px;
+    classDef pending fill:#F5F5F5,stroke:#999,stroke-width:1px;
+
+    class S1 current;
+    class S2,S3,S4,S5,S6,S7,S8 pending;
+```
+
 # Plano de Estudos — Senior .NET Developer / Code Quality Lead
 
 ## Objetivo
